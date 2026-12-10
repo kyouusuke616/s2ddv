@@ -1,4 +1,5 @@
-intern @ huawei, computer engineering student interested in quantitative research, financial markets and AI
+building tools that turn messy data into decisions.
 
+computer engineering student. python, quantitative research, financial markets, applied ai.
 
-currently writing python, expanding financial/economics knowledge + analysis through code and AI
+currently: independent work on market analysis, economic modeling and systems that learn from data.
